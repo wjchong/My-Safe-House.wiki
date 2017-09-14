@@ -4,7 +4,7 @@ In today's world, we are facing climate changes disaster and possibility of 3rd 
 
 My-Safe-House is a Smart intelligent house where you can live through all kinds of disaster and even, the 3rd world war. 
 
-Inside My-Safe-House, it is computerised-centered system. It will self grow foods and water, and even air. You can typically live inside My-Safe-House until the disaster is over, properly few months, or even you may live through your life without being harmed by external factors such as tsunami,earth-quake, and even 3rd world war. In another words, you don't have to evacuate during Hurricane.
+Inside My-Safe-House, it is computerised-centered system. It will self grow foods and water, and even air. You can typically live inside My-Safe-House until the disaster is over, properly few months, or even you may live through your life without being harmed by external factors such as tsunami,earth-quake, radiation and even 3rd world war. In another words, you don't have to evacuate during Hurricane.
 
 We currently have a team of expertise from Radiation department, agriculture sector, ex government official of US. department, water analysis department. 
 
